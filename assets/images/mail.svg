@@ -1,0 +1,21 @@
+<svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_1064_584)">
+<rect width="70" height="70" rx="35" fill="white" fill-opacity="0.01"/>
+<path d="M31.7706 33.8511L32.847 34.856C34.0669 36.0045 35.9326 36.0045 37.1525 34.856L38.1571 33.9229L38.3007 33.7793L47.4141 25.4531C47.4859 25.3813 47.4141 25.3096 47.3423 25.3096H22.6571C22.5854 25.3096 22.5136 25.4531 22.5854 25.4531L31.7706 33.8511Z" fill="#E80186"/>
+<path d="M21.1504 26.8891C21.0786 26.8173 21.0068 26.8891 21.0068 26.9609V43.0391C21.0068 43.1109 21.0786 43.1827 21.1504 43.1109L26.7476 37.4404C28.3263 35.8613 28.2545 33.2773 26.6041 31.77L21.1504 26.8891Z" fill="#E80186"/>
+<path d="M35.5738 38.373C35.4303 38.5166 35.215 38.5884 34.9997 38.5884C34.7845 38.5884 34.5692 38.5166 34.4257 38.373L32.2729 36.3633C31.6988 35.789 30.7659 35.8608 30.2636 36.435L22.5854 44.5459C22.5136 44.6177 22.5854 44.6895 22.6571 44.6895H47.3423C47.4141 44.6895 47.4859 44.5459 47.4141 44.5459L39.7359 36.435C39.1618 35.8608 38.3007 35.8608 37.7266 36.3633L35.5738 38.373Z" fill="#E80186"/>
+<path d="M48.9928 26.7451L42.8933 32.272C41.5298 33.4922 41.4581 35.5738 42.7498 36.8658L48.8493 43.1104C48.9211 43.1822 48.9928 43.1105 48.9928 43.0387V26.9605C48.9928 26.8887 48.9928 26.8169 48.9928 26.7451Z" fill="#E80186"/>
+</g>
+<defs>
+<filter id="filter0_i_1064_584" x="0" y="0" width="70" height="70" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.909804 0 0 0 0 0.00392157 0 0 0 0 0.52549 0 0 0 0.6 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_1064_584"/>
+</filter>
+</defs>
+</svg>

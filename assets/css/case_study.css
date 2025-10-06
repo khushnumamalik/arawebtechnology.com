@@ -1,0 +1,461 @@
+/* header + hero bg css */
+.hero-container-about{
+    min-height: 420px;
+  }
+  .hero-background {
+      height: 392px;
+    }
+  .about-heading
+    {
+      z-index: 10;
+      position: relative;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      margin: 88px;
+    }
+  .about-heading h1{
+        background-color: transparent;
+        font-size: 4rem;
+          text-align:center;
+    }
+  .about-heading div{
+      font-size: 1rem;
+  }
+.about-heading div a.about-tag-a{
+    color:  #fcb85e;
+}
+.about-heading div span a.first-home{
+    color:#fff;
+}
+.about-heading div span a.first-home:hover{
+    color:#fcb85e;
+}
+
+
+/* Case study page */
+.case-header{
+    padding: 0 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.4rem;
+}
+.case-header > h2{
+    font-size: 3rem;
+    font-family: "Roboto Slab";
+    font-weight: 700;
+    line-height: 60px;
+    width: 50%;
+    text-align: center;
+}
+.case-header > p{
+    font-size: 1rem;
+    font-family: "Roboto";
+    color: #3C3C3C;
+    line-height: 24px;
+    width: 33%;
+    text-align: center;
+}
+.case-container{
+    margin: 3rem 0;
+    padding: 0 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.case-container .case-box{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.case-container .case-box:nth-of-type(even){
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+}
+.case-box .case-img{
+    width: 48%;
+    height: 320px; 
+    overflow: hidden; 
+}
+.case-box .case-img img{ 
+    width: 100%; 
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+.case-box .case-content{
+    width: 48%;
+}
+.case-box .case-content h2{
+    width: 60%;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 44px;
+}
+
+.case-box .case-content p{
+    width: 75%;
+    font-size: 1rem;
+    color: #3C3C3C;
+    line-height: 27px;
+    padding-top: 0.7rem;
+}
+.case-box .case-content a{
+    margin-top: 1.2rem;
+}
+
+
+
+
+  @media screen and (max-width:576px) {
+    .about-heading h1 {
+      font-size: 2.5rem;
+    }
+    .about-heading{
+        margin: 88px 40px;
+    }
+    .hero-background{
+        height: 360px;
+    }
+    .hero-container-about{
+        min-height: 395px;
+    }
+    .blog-container{
+      margin-top: 0;
+      flex-direction: column;
+    }
+    .case-header{
+        margin-top: 1rem;
+    }
+    .case-header > h2{
+        font-size: 2.5rem;
+        width: 100%;
+        line-height: 40px;
+    }
+    .case-header > p{
+        font-size: 0.875rem;
+        width: 80%;
+        padding-top: 1rem;
+        line-height: 20px;
+    }
+    .case-container{
+        margin: 2rem 0;
+        gap: 2rem;
+    }
+    .case-container .case-box{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .case-container .case-box:nth-of-type(even){
+        flex-direction: column;
+        gap: 20px;
+    }
+    .case-box .case-img{
+        width: 100%;
+    }
+    .case-box .case-content{
+        width: 100%;
+    }
+    .case-box .case-content h2{
+        width: 100%;
+        font-size: 1.5rem;
+        font-weight: 500;
+        line-height: 36px;
+    }
+    
+    .case-box .case-content p{
+        width: 100%;
+        font-size: 0.875rem;
+        line-height: 24px;
+        padding-top: 0.25rem;
+    }
+    .case-box .case-content a{
+        margin-top: 1rem;
+    }
+}  
+
+
+
+/* Case Study project detail model page */
+
+.case-banner-img{
+    height: 400px; 
+    overflow: hidden; 
+}
+.case-banner-img img{
+    width: 100%; 
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+.project-details{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 2rem 1rem;
+    justify-content: space-between;
+}
+.project-details .case-category{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+}
+.case-category .project-cat{
+    font-size: 1.5rem;
+    font-family: "Roboto Slab";
+    font-weight: 500;
+    line-height: 28px;
+}
+.case-category .project-name{
+    font-size: 1rem;
+    font-family: "Roboto";
+    font-weight: 600;
+    line-height: 21px;
+    color: #E80186;
+}
+.model-body > h1{
+    font-size: 3rem;
+    font-family: "Roboto Slab";
+    font-weight: 800;
+    line-height: 57px;
+    
+}
+
+.project-content{
+    border: 1px solid #FFA800;
+    background-color: #FFF7E7;
+    border-radius: 10px;
+    margin-top: 2.4rem;
+    margin-bottom: 2rem;
+}
+.project-content > h2{
+    font-size: 2rem;
+    font-family: "Roboto";
+    font-weight: 500;
+    line-height: 43px;
+    color: #000;
+    border-bottom: 1px solid #FFA800;
+    padding:  1rem;
+    
+}
+.project-content > p{
+    font-size: 1rem;
+    font-family: "Roboto";
+    font-weight: 400;
+    line-height: 24px;
+    color: #000;
+    padding:  1rem;
+}
+.project-container{
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.project-objective{
+    border: 0.8px solid#E80186;
+    padding: 1rem;
+    background-color: #FFEFF8;
+    margin-bottom: 2rem;
+    width: 48%;
+    border-radius: 10px;
+    
+}
+.project-solution{
+    border: 0.8px solid #550096;
+    padding: 1rem;
+    background-color: #F7EDFF;
+    margin-bottom: 2rem;
+    width: 48%;
+    border-radius: 10px;
+}
+.project-objective > h3 ,.project-solution > h3{
+    font-size: 2rem;
+    font-family: "Roboto Slab";
+    font-weight: 500;
+    line-height: 43px;
+    color: #000;
+    padding-bottom: 1.4rem;
+    
+}
+.project-objective > p,
+.project-solution > p{
+    font-size: 1rem;
+    font-family: "Roboto";
+    font-weight: 400;
+    line-height: 24px;
+    color: #000;
+}
+.project-img-cont{
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.project-img-cont .sub-img1{
+    width: 55%;
+    height: 580px;
+    overflow: hidden;
+}
+.project-img-cont .sub-img1 img,
+.project-img-cont .sub-img2 img{
+    width: 100%; 
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+.project-img-cont .sub-img1:last-of-type{
+    display: flex;
+    width: 42%;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.project-img-cont .sub-img2{
+    width: 100%;
+    height: 285px;
+    overflow: hidden;
+}
+.project-req{
+    border: 1px solid #FFA800;
+    background-color: #FFF7E7;
+    border-radius: 10px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+.project-req > h2{
+    font-size: 2rem;
+    font-family: "Roboto";
+    font-weight: 500;
+    line-height: 43px;
+    color: #000;
+    border-bottom: 1px solid #FFA800;
+    padding:  1rem;
+}
+.require-list{
+    justify-content: space-between;
+}
+.require-list-box{
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.8rem;
+}
+.require-list-box .require-list{
+    width: 23%;
+    display: flex;
+    gap: 0.65rem;
+    flex-direction: column;
+}
+.require-list .req-list-item{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.4rem;
+}
+.require-list .req-list-item img{
+    width: 16px;
+}
+
+/* with till 767px */
+@media screen and (max-width:767px) {
+    .case-banner-img{
+        height: 300px; 
+    }
+    .project-details{
+
+        gap: 2rem;
+    }
+    .project-details .case-category{
+        width: 40%;
+    }
+    .case-category .project-cat{
+        font-size: 1.25rem;
+    }
+    .case-category .project-name{
+        font-size: 0.875rem;
+    }
+    .model-body > h1{
+        font-size: 2rem;
+        font-weight: 500;
+        line-height: 32px;
+        margin-top: -2rem;
+    }
+    .project-content{
+        margin-top: 1.6rem;
+    }
+    .project-content > h2{
+        font-size: 1.4rem;
+        padding: 0.4rem 1rem;
+    }
+    .project-content > p{
+        font-size: 0.875rem;
+        line-height: 22px;
+        padding: 0.8rem 1rem;
+    }
+    .project-container{
+        flex-direction: column;
+    }
+    .project-objective{
+        width: 100%;
+    }
+    .project-solution{
+        width: 100%;
+    }
+    .project-objective > h3 ,.project-solution > h3{
+        font-size: 1.4rem;
+        line-height: 30px;
+        padding-bottom: 1rem;
+    }
+    .project-objective > p,
+    .project-solution > p{
+        font-size: 0.875rem;
+        line-height: 22px;
+    }
+    .project-img-cont{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .project-img-cont .sub-img1{
+        width: 100%;
+        height: 350px;
+    }
+    .project-img-cont .sub-img1 img,
+    .project-img-cont .sub-img2 img{
+        width: 100%; 
+        height: 100%;
+        object-fit: cover; 
+        border-radius: 10px;
+    }
+    .project-img-cont .sub-img1:last-of-type{
+        width: 100%;
+        height: 220px;
+        flex-direction: row;
+        gap:20px;
+        align-items: flex-start;
+    }
+    .project-img-cont .sub-img2{
+        height: 200px;
+    }
+    .project-req > h2{
+        font-size: 1.4rem;
+        line-height: 30px;
+        padding:  1rem;
+    }
+    .require-list-box{
+       flex-direction: column;
+       padding: 1rem;
+       gap: 0.65rem;
+    }
+    .require-list-box .require-list{
+        width: 100%;
+        display: flex;
+        gap: 0.65rem;
+        flex-direction: column;
+    }
+}
+
+    

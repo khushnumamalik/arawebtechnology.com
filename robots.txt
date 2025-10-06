@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /message.php
+Disallow: /terms-conditions.php
+Disallow: /privacy-policy.php
+Disallow: /blog.php?cat=web-development
+Disallow: /blog.php?cat=digital-marketing
+Disallow: /blog.php?cat=ui-ux-design
+Disallow: /cgi-bin/
+Sitemap: https://arawebtechnologies.com/sitemap.xml

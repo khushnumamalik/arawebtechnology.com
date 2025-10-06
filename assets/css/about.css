@@ -1,0 +1,541 @@
+/* header + hero bg css */
+.hero-container-about{
+  min-height: 420px;
+}
+.hero-background {
+    height: 392px;
+  }
+.about-heading
+  {
+    z-index: 10;
+    position: relative;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 88px;
+  }
+.about-heading h1{
+      background-color: transparent;
+      font-size: 4rem;
+      text-align:center;
+  }
+.about-heading div{
+    font-size: 1rem;
+}
+.about-heading div a.about-tag-a{
+    color:  #fcb85e;
+}
+.about-heading div span a.first-home{
+    color:#fff;
+}
+.about-heading div span a.first-home:hover{
+    color:#fcb85e;
+}
+
+.about-us-container{
+  padding:0 5%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.about-left{
+  width: 48%;
+  position: relative;
+}
+.about-left img{
+  /* aspect-ratio: 1.56; */
+  object-fit: cover;
+  width: 592px;
+  border-radius: 10px;
+  align-self: flex-end;
+  /* margin-top: 56px; */
+  max-width: 100%; /* Ensures the image is responsive */
+  height: 480px;
+}
+.about-expert-box{
+  position: absolute;
+  right: 30px;
+  bottom:-30px;
+  background-color: #1614144d;
+  border-radius: 10px;
+  color: #fff;
+  padding: 1rem 2.4rem;
+}
+.about-expert-box h4{
+  background-color: #FFA800;
+  color: #fff;
+  padding: .4rem;
+  border-radius: 30px;
+  font-size: 20px;
+  text-align: center;
+  font-family: "Roboto Slab";
+}
+.about-expert-box ul{
+  margin-bottom: 0;
+}
+.about-expert-box ul li{
+  text-align: center;
+  padding: .4rem;
+}
+.about-right{
+  width: 48%;
+  object-fit: contain;
+}
+.about-right span{
+  color: #550096;
+  font-size: 17px;
+  font-family: "Roboto Slab";
+}
+.about-right >h2{
+  font-size: 2.5rem;
+  line-height: 3rem;
+  width: 80%;
+  font-family: "Roboto Slab";
+}
+
+.about-right> p{
+  font-size: 1rem;
+  line-height: 22.4px;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.about-right-inner{
+  border: 0.8px solid #000;
+  border-radius: 10px;
+  padding: 1.3rem 1rem;
+}
+.about-right-inner .increase-heading-div{
+  display: flex;
+  flex-direction: row;
+}
+.about-right-inner .increase-heading-div h3{
+  display: inline-flex;
+  font-size: 1.5rem;
+  line-height: 57px;
+  padding-right: 1.5rem;
+  font-family: "Roboto Slab";
+}
+.about-right-inner .increase-heading-div h2{
+  display: inline-flex;
+  padding-right: 1.5rem;
+  font-family: "Roboto Slab";
+  font-size: 3rem;
+  color: #E80186;
+  
+}
+@media screen  and (min-width:576px) and (max-width:1250px) {
+  .about-expert-box{
+    right: -30px;
+    bottom:-30px;
+    padding: 1rem 2.1rem;
+  }
+  .about-left,.about-right{
+    width: 46%;
+  }
+}
+@media screen  and (max-width:576px) {
+  .about-heading h1 {
+    font-size: 2.5rem;
+  }
+  .about-heading{
+      margin: 88px 40px;
+  }
+  .hero-background{
+      height: 360px;
+  }
+  .hero-container-about{
+      min-height: 395px;
+  }
+  .about-us-container{
+    flex-direction: column-reverse;
+    gap: 1.5rem;
+    
+  }
+  .about-right{
+    width: 100%;
+  }
+  .about-right> h2{
+    width: 100%;
+    font-size: 2rem;
+    line-height: 2.4rem;
+  }
+  .about-right-inner{
+    padding: 1.3rem 1rem;
+  }
+  .about-right-inner .increase-heading-div{
+    display: flex;
+    flex-direction: row;
+  }
+  .about-right-inner .increase-heading-div h3{
+    font-size: 1.2rem;
+    line-height: 42px;
+    padding-right: 1rem;
+  }
+  .about-right-inner .increase-heading-div h2{
+    padding-right: 1rem;
+    font-size: 2rem;   
+  }
+  .about-expert-box{
+    right: -14px;
+    bottom: -14px;
+  }
+  .about-left{
+    width: 100%;
+  }
+  .about-expert-box ul li{
+    font-size: .85rem;
+  }
+  .about-expert-box h4{
+    font-size: 17px;
+  }
+}
+@media screen and (min-width:576px) and (max-width:820px)
+{
+  .about-heading h1 {
+    font-size: 2.5rem;
+  }
+  .about-us-container{
+    flex-direction: column-reverse;
+    gap: 1.5rem;
+    
+  }
+  .about-left img {
+    width: 100%;
+  }
+  .about-right{
+    width: 100%;
+  }
+  .about-right> h2{
+    width: 100%;
+    font-size: 2rem;
+    line-height: 2.4rem;
+  }
+  .about-right-inner{
+    padding: 1.3rem 1rem;
+  }
+  .about-right-inner .increase-heading-div{
+    display: flex;
+    flex-direction: row;
+  }
+  .about-right-inner .increase-heading-div h3{
+    font-size: 1.2rem;
+    line-height: 42px;
+    padding-right: 1rem;
+  }
+  .about-right-inner .increase-heading-div h2{
+    padding-right: 1rem;
+    font-size: 2rem;   
+  }
+  .about-expert-box{
+    right: -14px;
+    bottom: -14px;
+  }
+  .about-left{
+    width: 100%;
+  }
+  .about-expert-box ul li{
+    font-size: .85rem;
+  }
+  .about-expert-box h4{
+    font-size: 17px;
+  } 
+}
+@media screen and (min-width:820px) and (max-width:1120px) {
+  .about-heading h1 {
+    font-size: 2.6rem;
+  }
+  .about-right >h2 {
+    font-size: 2rem;
+    line-height: 39px;
+  }
+  .about-right-inner .increase-heading-div h3 {
+    padding-right: 1rem;
+    font-size: 1.3rem;
+  }
+  .about-right-inner .increase-heading-div h2 {
+    font-size: 1.8rem;
+    padding-right: 1rem;
+  }
+}
+/* Our Mission container */
+.mission-container{
+  padding: 0 5%;
+  margin-top: 4rem;
+}
+.row-mission{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.mission-box{
+  width: 49%;
+  border: 1px solid #FFA800;
+  padding: 1.4rem;
+  border-radius: 10px;
+ 
+}
+.mission-headings{
+  width: 95%;
+  margin: 1rem 0;
+}
+.mission-headings h3{
+  display: inline-flex;
+}
+.mission-box .mission-headings span{
+  display: inline-flex;
+  width: 60%;
+  float: right;
+  margin-top: 18px;
+  border-top: 0.3px solid #000;
+}
+.mission-box p{
+  line-height: 22px;
+}
+.row-philospy{
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.philosophy-box{
+  width: 70%;
+}
+.row-philospy .yt-video{
+  border: 0.5px solid #000;
+  width: 38%;
+  border-radius: 10px;
+}
+@media screen and (max-width:576px) {
+  .row-mission, .row-philospy{
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .mission-box{
+    width: 100%;
+  }
+  .mission-box .mission-headings span{
+    width: 35%;
+  }
+  .row-philospy .yt-video{
+    width: 100%;
+    height: 200px;
+  }
+}
+
+/* Experience Fuel */
+.stats-container {
+  margin-top: 1.8rem;
+    background: rgba(255, 239, 248, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5%;
+    padding-bottom: 3rem;
+  }
+  
+  .content-wrapper-about {
+    display: flex;
+    width: 100%;
+    padding-top: 1.5rem;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .main-heading {
+    color: rgba(176, 176, 176, 1);
+    text-align: center;
+    font: 300 3rem/58px "Roboto Slab", Helvetica, sans-serif;
+  }
+  
+  .heading-text-black {
+    font-family: Roboto Slab, sans-serif;
+    font-weight: 600;
+    color: rgba(3, 3, 3, 1);
+  }
+  
+  .heading-text-pink {
+    font-family: Roboto Slab, sans-serif;
+    font-weight: 600;
+    color: rgba(232, 1, 134, 1);
+  }
+  
+  .subheading {
+    color: rgba(133, 133, 133, 1);
+    text-align: center;
+    margin-top: 19px;
+    font: 500 1rem/24px Roboto, sans-serif;
+  }
+  
+  .stats-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 20px; */
+    width: 100%;
+    margin-top: 50px;
+  }
+  
+  .stat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+  }
+  
+  .stat-content {
+    border-radius: 50%;
+    display: flex;
+    width: 260px;
+    height: 260px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 168, 0, 1);
+  }
+  
+  .stat-number {
+    color: rgba(232, 1, 134, 1);
+    font: 600 65px/1 Roboto Slab, sans-serif;
+  }
+  
+  .stat-label {
+    color: rgba(0, 0, 0, 1);
+    font: 500 18px/1.2 Roboto, sans-serif;
+    margin-top: 10px;
+  }
+  
+  @media (max-width: 700px) {
+    .stats-container {
+      padding: 0 20px;
+      padding-bottom: 3rem;
+    }
+  
+    .content-wrapper-about {
+      max-width: 100%;
+    }
+  
+    .main-heading {
+      max-width: 100%;
+      font-size: 30px;
+      line-height: 35px;
+    }
+  
+    .subheading {
+      max-width: 100%;
+      font-size: 0.875rem;
+    }
+  
+    .stats-grid {
+      flex-direction: column;
+      gap: 1.4rem;
+      margin-top: 1.4rem;
+    }
+  
+    .stat-card {
+      width: 50%;
+    }
+  
+    .stat-content {
+      width: 200px;
+      height: 200px;
+    }
+  
+    .stat-number {
+      font-size: 30px;
+    }
+  }
+  @media screen and (min-width:700px) and (max-width:1050px) {
+    .stats-container {
+      padding: 0 20px;
+      padding-bottom: 3rem;
+    }
+  
+    .content-wrapper-about {
+      max-width: 100%;
+    }
+  
+    .main-heading {
+      max-width: 100%;
+      font-size: 30px;
+      line-height: 35px;
+    }
+  
+    .subheading {
+      max-width: 100%;
+      font-size: 0.875rem;
+    }
+  
+    .stats-grid {
+      flex-direction: row;
+      justify-content: center;
+      gap: 1.4rem;
+      margin-top: 1.4rem;
+    }
+  
+    .stat-card {
+      width: 22%;
+    }
+  
+    .stat-content {
+      width: 165px;
+      height: 165px;
+    }
+    .stat-label {
+      font-size: 1rem;
+    }
+    .stat-number {
+      font-size: 30px;
+    }
+}
+@media screen and (min-width:1050px) and (max-width:1250px) {
+  .stats-container {
+    padding: 0 20px;
+    padding-bottom: 25px;
+  }
+
+  .content-wrapper-about {
+    max-width: 100%;
+  }
+
+  .main-heading {
+    max-width: 100%;
+    font-size: 38px;
+    line-height: 35px;
+  }
+
+  .subheading {
+    max-width: 100%;
+    font-size: 1rem;
+  }
+
+  .stats-grid {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.4rem;
+    margin-top: 1.4rem;
+  }
+
+  .stat-card {
+    width: 22%;
+  }
+
+  .stat-content {
+    width: 200px;
+    height: 200px;
+  }
+  .stat-label {
+    font-size: 1.25rem;
+  }
+  .stat-number {
+    font-size: 30px;
+  }
+}
